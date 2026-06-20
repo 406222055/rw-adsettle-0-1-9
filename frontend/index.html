@@ -85,9 +85,84 @@
         </div>
       </div>
 
+      <div class="toolbar">
+        <form id="filterForm" class="filter-form">
+          <label>
+            客户
+            <input name="clientName" placeholder="客户名称">
+          </label>
+          <label>
+            渠道
+            <select name="channel">
+              <option value="">全部</option>
+              <option>搜索广告</option>
+              <option>信息流广告</option>
+              <option>短视频广告</option>
+              <option>社交广告</option>
+            </select>
+          </label>
+          <label>
+            状态
+            <select name="status">
+              <option value="">全部</option>
+              <option value="quoted">已报价</option>
+              <option value="executing">执行中</option>
+              <option value="settlement_pending">待确认结算</option>
+              <option value="settled">已结算</option>
+            </select>
+          </label>
+          <div class="grid-two">
+            <label>
+              起始
+              <input name="fromDate" type="date">
+            </label>
+            <label>
+              截止
+              <input name="toDate" type="date">
+            </label>
+          </div>
+          <button type="reset" class="reset-btn">重置</button>
+        </form>
+        <div class="view-switch">
+          <button type="button" class="view-btn active" data-view="list">列表</button>
+          <button type="button" class="view-btn" data-view="timeline">时间轴</button>
+        </div>
+      </div>
+
       <div id="campaignList" class="campaign-list"></div>
+
+      <div id="timelineView" class="timeline-view hidden">
+        <div class="timeline-header">
+          <button type="button" id="prevMonthBtn" class="nav-btn">&lsaquo; 上月</button>
+          <strong id="timelineTitle"></strong>
+          <button type="button" id="nextMonthBtn" class="nav-btn">下月 &rsaquo;</button>
+          <button type="button" id="todayBtn" class="nav-btn ghost">本月</button>
+        </div>
+        <div class="timeline-container">
+          <div id="timelineGrid" class="timeline-grid"></div>
+        </div>
+      </div>
     </section>
   </main>
+
+  <div id="summaryOverlay" class="summary-overlay hidden">
+    <div class="summary-card" role="dialog" aria-modal="true">
+      <button type="button" class="summary-close" aria-label="关闭">&times;</button>
+      <div class="summary-head">
+        <span class="status-pill"></span>
+        <h3></h3>
+      </div>
+      <p class="summary-meta"></p>
+      <dl class="summary-metrics">
+        <div><dt>报价金额</dt><dd class="quote-amount"></dd></div>
+        <div><dt>执行单价</dt><dd class="unit-price"></dd></div>
+        <div><dt>报价数量</dt><dd class="quoted-qty"></dd></div>
+        <div><dt>执行数量</dt><dd class="executed-qty"></dd></div>
+        <div><dt>结算金额</dt><dd class="settlement-amount"></dd></div>
+      </dl>
+      <p class="summary-note"></p>
+    </div>
+  </div>
 
   <template id="campaignTemplate">
     <article class="campaign-card">

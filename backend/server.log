@@ -41,3 +41,20 @@
 2026/06/20 18:32:08 main.go:433: GET /styles.css
 2026/06/20 18:32:08 main.go:433: GET /app.js
 2026/06/20 18:32:08 main.go:433: GET /api/campaigns
+2026/06/20 21:27:23 main.go:82: listening on http://127.0.0.1:8096
+2026/06/20 21:27:23 main.go:84: listen tcp 127.0.0.1:8096: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/06/20 21:28:38 main.go:82: listening on http://127.0.0.1:8096
+2026/06/20 21:28:38 main.go:84: listen tcp 127.0.0.1:8096: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/06/20 21:30:31 main.go:82: listening on http://127.0.0.1:8096
+2026/06/20 21:30:47 main.go:433: POST /api/campaigns
+2026/06/20 21:31:01 main.go:433: GET /
+2026/06/20 21:31:01 main.go:433: GET /styles.css
+2026/06/20 21:31:01 main.go:433: GET /app.js
+2026/06/20 21:31:01 main.go:433: GET /@vite/client
+2026/06/20 21:31:26 main.go:82: listening on http://127.0.0.1:8096
+2026/06/20 21:31:26 main.go:84: listen tcp 127.0.0.1:8096: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/06/20 21:31:47 main.go:82: listening on http://127.0.0.1:8096
+2026/06/20 21:31:47 main.go:84: listen tcp 127.0.0.1:8096: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/06/20 21:32:55 main.go:82: listening on http://127.0.0.1:8097
+2026/06/20 21:32:55 main.go:84: listen tcp 127.0.0.1:8097: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+2026/06/20 21:34:19 main.go:82: listening on http://127.0.0.1:9123
